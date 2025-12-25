@@ -1,0 +1,21 @@
+Home,matches_won,matches_lost,matches_draw,matches_count,mostly_wins
+Arsenal,11,2,6,19,True
+Aston Villa,11,1,7,19,True
+Bournemouth,8,7,4,19,False
+Brentford,9,6,4,19,False
+Brighton,8,3,8,19,False
+Chelsea,12,2,5,19,True
+Crystal Palace,6,6,7,19,False
+Everton,5,5,9,19,False
+Fulham,7,7,5,19,False
+Ipswich Town,1,14,4,19,False
+Leicester City,4,12,3,19,False
+Liverpool,14,1,4,19,True
+Manchester City,13,3,3,19,True
+Manchester Utd,7,9,3,19,False
+Newcastle Utd,12,5,2,19,True
+Nott'ham Forest,9,5,5,19,False
+Southampton,1,15,3,19,False
+Tottenham,6,10,3,19,False
+West Ham,5,9,5,19,False
+Wolves,6,10,3,19,False

@@ -1,0 +1,21 @@
+Away,matches_won,matches_lost,matches_draw,matches_count,mostly_wins
+Arsenal,2,9,8,19,False
+Aston Villa,9,8,2,19,False
+Bournemouth,5,7,7,19,False
+Brentford,8,7,4,19,False
+Brighton,6,8,5,19,False
+Chelsea,7,8,4,19,False
+Crystal Palace,5,7,7,19,False
+Everton,7,6,6,19,False
+Fulham,7,8,4,19,False
+Ipswich Town,10,3,6,19,True
+Leicester City,13,2,4,19,True
+Liverpool,3,11,5,19,False
+Manchester City,6,8,5,19,False
+Manchester Utd,9,4,6,19,False
+Newcastle Utd,7,8,4,19,False
+Nott'ham Forest,6,10,3,19,False
+Southampton,15,1,3,19,True
+Tottenham,12,5,2,19,True
+West Ham,8,6,5,19,False
+Wolves,10,6,3,19,True
